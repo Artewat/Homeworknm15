@@ -1,0 +1,5 @@
+﻿CREATE TABLE dbo.Products (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Name NVARCHAR(255) NOT NULL,
+    Price DECIMAL(9,2) NOT NULL
+);
